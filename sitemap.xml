@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://your-domain.example/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://your-domain.example/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://your-domain.example/"/>
+  </url>
+  <url>
+    <loc>https://your-domain.example/barbers.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://your-domain.example/barbers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://your-domain.example/barbers.html"/>
+  </url>
+  <url>
+    <loc>https://your-domain.example/booking.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://your-domain.example/booking.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://your-domain.example/booking.html"/>
+  </url>
+</urlset>
